@@ -6,9 +6,9 @@
 **Project:** Project 1 – Customer Segmentation using RFM Analysis  
 **Project Title:** Customer Segmentation Using Recency, Frequency and Monetary Analysis
 
-**Submitted By:** Your Name  
-**Course / Department:** Your Department  
-**Submission Date:** Your Date
+**Submitted By:** Mari Muthu M
+**Course / Department:** Data Analysis 
+**Submission Date:** 01-12-2026
 
 ---
 
